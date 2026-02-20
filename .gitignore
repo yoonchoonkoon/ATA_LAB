@@ -1,0 +1,17 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# VSCode
+.vscode/
+
+# Logs / Results
+results/
+*.log
+
+# OS
+.DS_Store
+Thumbs.dbrepo-harness/venv/
